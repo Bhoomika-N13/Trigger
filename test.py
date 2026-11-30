@@ -1,1 +1,1 @@
-print("Vidyavardhaka College of Engineering")
+print("Welcome to VVCE")
